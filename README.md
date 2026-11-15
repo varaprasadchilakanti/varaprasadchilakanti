@@ -1,23 +1,32 @@
-Backend engineer. I work on AI agents and the guards around them.
+### Hi, I'm Vara Prasad.
 
-The question I can't stop asking is what happens when software is wrong. A wrong
-answer from a chatbot is an annoyance; a wrong action from an agent has already
-happened. So I design the failure first: what the system must refuse, what it must
-never touch, what a person has to approve before it acts. And I don't call a guard a
-guard until I have watched its test fail.
+I'm a backend engineer working on AI agents, and on the part most people skip:
+what an agent must never do.
 
-That habit came from civil engineering at IIT Hyderabad, where a drawing earns no
-trust until the calculation shows what it can carry and how it fails.
+A wrong answer can be ignored. A wrong action has already happened.
+So I start with the failure:
 
-My public work is **[Reveille](https://github.com/varaprasadchilakanti/reveille)**,
-a command-line tool that turns a local Git clone into one offline report, with
-versioned JSON for scripts and coding agents. `pipx install reveille` and it runs.
-It treats the repository it reads as hostile, and every security fix ships with a
-test that fails if the bug comes back. It counts commits and changed lines, and it
-refuses to pretend that counting them measures people.
+- what the system must refuse
+- what it must never touch
+- what a person approves before it acts
 
-Python, Rust, SQL, Java, C, JavaScript. PyTorch, MCP, RAG, LLM evaluation.
+And a guard isn't a guard until I've watched its test fail.
 
-If you build systems that act on the real world, I would like to hear from you:
+---
+
+**[Reveille](https://github.com/varaprasadchilakanti/reveille)** turns a Git clone into one
+offline report, with JSON for scripts and coding agents. Try it, no install:
+
+```sh
+uvx reveille summary
+```
+
+It treats the repository it reads as hostile, and every security fix ships with a test
+that fails if the bug comes back. It counts commits, but it won't pretend that measures people.
+
+---
+
+I work in Python, Rust, SQL, Java, C and JavaScript.
+If you build things that act on the real world, I'd like to hear from you:
 [LinkedIn](https://www.linkedin.com/in/varaprasadchilakanti) or
 [email](mailto:varaprasadchilakanti@gmail.com).
