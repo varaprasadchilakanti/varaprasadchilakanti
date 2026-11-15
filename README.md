@@ -1,24 +1,23 @@
-I build backend systems and AI agents in Python, and I publish tools that say
-what they cannot do.
+Backend engineer. I work on AI agents and the guards around them.
 
-## Open source
+The question I can't stop asking is what happens when software is wrong. A wrong
+answer from a chatbot is an annoyance; a wrong action from an agent has already
+happened. So I design the failure first: what the system must refuse, what it must
+never touch, what a person has to approve before it acts. And I don't call a guard a
+guard until I have watched its test fail.
 
-**[Reveille](https://github.com/varaprasadchilakanti/reveille)** turns a Git
-repository's history into one offline HTML report, and answers scripts and coding
-agents in JSON.
+That habit came from civil engineering at IIT Hyderabad, where a drawing earns no
+trust until the calculation shows what it can carry and how it fails.
 
-- It never changes the Git data it reads and makes no network calls; a clone it
-  cannot read safely is refused, not guessed at.
-- Its [threat model](https://github.com/varaprasadchilakanti/reveille/blob/v0.10.0/SECURITY.md#threat-model)
-  treats the repository it reads as hostile, and lists each attack it has closed with
-  a test that fails if the fix is removed.
-- It scores people only when asked to, with `--ranking`.
+My public work is **[Reveille](https://github.com/varaprasadchilakanti/reveille)**,
+a command-line tool that turns a local Git clone into one offline report, with
+versioned JSON for scripts and coding agents. `pipx install reveille` and it runs.
+It treats the repository it reads as hostile, and every security fix ships with a
+test that fails if the bug comes back. It counts commits and changed lines, and it
+refuses to pretend that counting them measures people.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/varaprasadchilakanti/reveille/v0.10.0/docs/images/report-dark.png">
-  <img src="https://raw.githubusercontent.com/varaprasadchilakanti/reveille/v0.10.0/docs/images/report-light.png" width="720" alt="The top of a Reveille report for a sample repository with invented contributors: summary figures, findings in plain sentences, and a curve of how commits are spread across six people.">
-</picture>
+Python, Rust, SQL, Java, C, JavaScript. PyTorch, MCP, RAG, LLM evaluation.
 
-## Background
-
-Civil engineering at IIT Hyderabad, with minors in economics and climate change.
+If you build systems that act on the real world, I would like to hear from you:
+[LinkedIn](https://www.linkedin.com/in/varaprasadchilakanti) or
+[email](mailto:varaprasadchilakanti@gmail.com).
