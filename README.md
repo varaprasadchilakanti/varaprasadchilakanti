@@ -1,32 +1,18 @@
-### Hi, I'm Vara Prasad.
+I'm a software engineer working across Python backend systems and agentic AI. I
+build services and workflows that bring language models, tools and operational
+systems together through structured planning and controlled execution.
 
-I'm a backend engineer working on AI agents, and on the part most people skip:
-what an agent must never do.
+I approach problems by understanding their complexity before deciding how best
+to solve them. I value sound engineering decisions, verifiable outcomes and
+designs that remain maintainable over time.
 
-A wrong answer can be ignored. A wrong action has already happened.
-So I start with the failure:
+I studied Civil Engineering at IIT Hyderabad, with minors in Economics and
+Climate Change. These disciplines shaped my interest in systems, trade-offs and
+long-term thinking.
 
-- what the system must refuse
-- what it must never touch
-- what a person approves before it acts
+I maintain [Reveille](https://github.com/varaprasadchilakanti/reveille), an
+open-source Python CLI for Git repository analysis.
 
-And a guard isn't a guard until I've watched its test fail.
-
----
-
-**[Reveille](https://github.com/varaprasadchilakanti/reveille)** turns a Git clone into one
-offline report, with JSON for scripts and coding agents. Try it, no install:
-
-```sh
-uvx reveille summary
-```
-
-It treats the repository it reads as hostile, and every security fix ships with a test
-that fails if the bug comes back. It counts commits, but it won't pretend that measures people.
-
----
-
-I work in Python, Rust, SQL, Java, C and JavaScript.
-If you build things that act on the real world, I'd like to hear from you:
-[LinkedIn](https://www.linkedin.com/in/varaprasadchilakanti) or
-[email](mailto:varaprasadchilakanti@gmail.com).
+I'm always interested in exchanging ideas across disciplines. Perspectives from
+unfamiliar fields can challenge assumptions and reveal better ways to approach
+a problem.
